@@ -22,3 +22,10 @@ db.sqlite3
 .env
 .scannerwork/
 .sonar/
+
+# Environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
